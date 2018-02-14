@@ -25,14 +25,28 @@ Use the `color` property to color features with one of CARTO GL's [supported col
 width: 3
 color: hsv(0.1,1,1)
 ```
-
 ![screen shot 2018-02-14 at 3 12 01 pm](https://user-images.githubusercontent.com/1566273/36230948-75b88882-1199-11e8-9d60-713c1e3905e3.png)
-and colored (`color:`) equally, simply showing the location of each feature.
 
-color: ramp($cause_descrip,prism)
+### Color by Value
+#### String
 
+To color features by a string, use a `ramp()` including the attribute name appended with a `$` and a [CARTOColor Scheme](https://github.com/CartoDB/CartoColor/wiki/CARTOColor-Scheme-Names).
 
-## Render by Category
-### Points
-In the map below, we are visualizing centroids ext
-![screen shot 2018-02-14 at 2 18 10 pm](https://user-images.githubusercontent.com/1566273/36228777-6d3517c2-1192-11e8-8b73-4bc68b4e0fcf.png)
+`color: ramp($attribute,colorscheme)`
+ 
+The map below assigns a unique color to each category value in the `cause_descrip` field using a qualitative CARTOColor scheme `Prism`.
+
+```
+width: 3
+color: ramp($cause_descrip,Prism)
+```
+![screen shot 2018-02-14 at 3 39 06 pm](https://user-images.githubusercontent.com/1566273/36232131-cc1e110c-119d-11e8-81b4-8a70cd066e5a.png)
+
+### Color by Numbers
+#### Classed
+To classify  
+
+#### Unclassed
+
+#### Manual Classification
+ 
