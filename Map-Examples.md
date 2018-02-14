@@ -1,28 +1,38 @@
 ## About this Guide
 
-This guide describes how to create a variety of thematic map types with CARTO GL.
+This guide provides guidance to create a variety of common and more advanced thematic map types with CARTO GL.
 
-## Styling Properties
-In order to take full advantage of styling capabilities inside of CARTO GL, it is important to understand the styling properties available.
+## Points
+The maps below visualize centroids of fire perimeters in California between 1950-2016. Using these points as an example, we can begin to explore the capabilities inside of CARTO GL for data-driven visualizations. 
 
-### Style Overview
-| Property | Example Syntax | Default Value | Map Example | Notes |
-|---------------|----------------------------------------------------------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------|
-| `width` | `width: 3` |  | [simple points](https://cartodb.github.io/renderer-prototype/example/mapbox.html#eyJhIjoiYmlnX2RhdGFfZXhhbXBsZVxuIiwiYiI6IjRkMjEyMzc1Mzg2YmFmMWEwOWJiODI2MDhjNjQ4MjE4OGRhM2E1YjAiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6ImNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICAzXG5cblxuIiwiZiI6eyJsbmciOi05OC4xMDA4MzUwMjA5MjQwMiwibGF0Ijo0Ny4yNzIzODk5NTY0Nzg2MzR9LCJnIjoyLjc5MzYyMjAwNDA3NDg4MjN9) | only for points and lines |
-| `color` | `color: rgba(133, 75, 227, 1)`      `color: hsv(0.73,0.69,0.89)` |  | [rgba](https://cartodb.github.io/renderer-prototype/example/mapbox.html#eyJhIjoiYmlnX2RhdGFfZXhhbXBsZVxuIiwiYiI6IjRkMjEyMzc1Mzg2YmFmMWEwOWJiODI2MDhjNjQ4MjE4OGRhM2E1YjAiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6ImNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICAzXG5jb2xvcjogcmdiYSgxMzMsIDc1LCAyMjcsIDEpXG5cblxuXG4iLCJmIjp7ImxuZyI6LTEwMC43MzI4NTE3MjI5NzIxNiwibGF0Ijo0NC4yNDk3Nzg2Njg2MDA0MX0sImciOjMuNzE0NTY1NDc4Mzc5NzcxfQ==)   [hsv](https://cartodb.github.io/renderer-prototype/example/mapbox.html#eyJhIjoiYmlnX2RhdGFfZXhhbXBsZVxuIiwiYiI6IjRkMjEyMzc1Mzg2YmFmMWEwOWJiODI2MDhjNjQ4MjE4OGRhM2E1YjAiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6ImNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICAzXG5jb2xvcjogaHN2KDAuNzMsMC42OSwwLjg5KVxuXG5cblxuXG4iLCJmIjp7ImxuZyI6LTEwNS4zMTk5MjAzMDA0MzE3LCJsYXQiOjQ5LjkwOTk5MjQzOTUwMjg0NH0sImciOjIuOTQ4MTk0MTc2NDQ5OTIxOH0=) |  |
-| `opacity` | `color: rgba(133, 75, 227,0.5)`  `color: opacity(hsv(0.73,0.69,0.89),0.2)` |  | [rgba](https://cartodb.github.io/renderer-prototype/example/mapbox.html#eyJhIjoiYmlnX2RhdGFfZXhhbXBsZVxuIiwiYiI6IjRkMjEyMzc1Mzg2YmFmMWEwOWJiODI2MDhjNjQ4MjE4OGRhM2E1YjAiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6ImNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICAzXG5jb2xvcjogcmdiYSgxMzMsIDc1LCAyMjcsIDAuMilcblxuXG5cbiIsImYiOnsibG5nIjotMTA1LjUwNDAxMTM5NjAyOTk3LCJsYXQiOjUxLjk5NDQ1OTMzNDYwMTEyfSwiZyI6Mi43MjEzMzU4MTE1OTc4MjAzfQ==)   [h,s,v](https://cartodb.github.io/renderer-prototype/example/mapbox.html#eyJhIjoiYmlnX2RhdGFfZXhhbXBsZVxuIiwiYiI6IjRkMjEyMzc1Mzg2YmFmMWEwOWJiODI2MDhjNjQ4MjE4OGRhM2E1YjAiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6ImNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICAzXG5jb2xvcjogb3BhY2l0eShoc3YoMC43MywwLjY5LDAuODkpLDAuMilcblxuXG5cblxuIiwiZiI6eyJsbmciOi0xMDMuODQxMzk0ODg5MjAxMzUsImxhdCI6NTEuMDE1MDkxNTkwOTMzMzR9LCJnIjozLjA0MzQ2MjEzNTE1NDA3OX0=) | global marker opacity set with rgba() |
-| `strokeWidth` | `strokeWidth: 2` | 0 | [example](https://cartodb.github.io/renderer-prototype/example/mapbox.html#eyJhIjoiYmlnX2RhdGFfZXhhbXBsZVxuIiwiYiI6IjRkMjEyMzc1Mzg2YmFmMWEwOWJiODI2MDhjNjQ4MjE4OGRhM2E1YjAiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6ImNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICA1XG5jb2xvcjogaHN2KDAuNzMsMC42OSwwLjg5KVxuc3Ryb2tlV2lkdGg6IDJcblxuXG5cblxuIiwiZiI6eyJsbmciOi04OC42Njk3NTczODMyODgxMywibGF0Ijo0OS45MTYwNTU3OTI1OTE4MzR9LCJnIjoyLjU4Mjg2MDkyNTY5NzA3NH0=) | should be combined with strokeColor |
-| `strokeColor` | `strokeColor: hsv(0.73,0.4,0.4)` | transparent | [example](https://cartodb.github.io/renderer-prototype/example/mapbox.html#eyJhIjoiYmlnX2RhdGFfZXhhbXBsZVxuIiwiYiI6IjRkMjEyMzc1Mzg2YmFmMWEwOWJiODI2MDhjNjQ4MjE4OGRhM2E1YjAiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6ImNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICA1XG5jb2xvcjogaHN2KDAuNzMsMC42OSwwLjg5KVxuc3Ryb2tlV2lkdGg6IDJcbnN0cm9rZUNvbG9yOiBoc3YoMC43MywwLjQsMC40KVxuXG5cblxuXG4iLCJmIjp7ImxuZyI6LTEwNC45NzQxODQxOTQ2MzI1OCwibGF0IjozOC4xMTU3NTI1NjY3OTk1fSwiZyI6My45ODgzMDczNTYzMTk5MjQ1fQ==) | strokecolor should be combined with strokeWidth |
-### Style by Value
-[ INSERT TABLE ]
+_Note: These examples show a subset of the original fire perimeters database from [CAL FIRE](http://frap.fire.ca.gov/data/frapgisdata-sw-fireperimeters_download)._
 
-### Style with Expressions
-[ INSERT TABLE ]
+### Simple Rendering
+#### `width`
 
-## Bringing it together
+To adjust the point size, use the `width` property. Other properties like point color render using CARTO GL's [defaults](link). 
 
+```
+width: 3
+```
+
+![screen shot 2018-02-14 at 2 56 20 pm](https://user-images.githubusercontent.com/1566273/36230312-42eb9d06-1197-11e8-9989-27276334aa13.png)
+
+#### `color`
+Use the `color` property to color features with one of CARTO GL's [supported color spaces](LINK).
+
+```
+width: 3
+color: hsv(0.1,1,1)
+```
+
+![screen shot 2018-02-14 at 3 12 01 pm](https://user-images.githubusercontent.com/1566273/36230948-75b88882-1199-11e8-9d60-713c1e3905e3.png)
+and colored (`color:`) equally, simply showing the location of each feature.
+
+color: ramp($cause_descrip,prism)
+
+
+## Render by Category
 ### Points
-
-#### Simple
-#### By Value: Color
-#### By Value: Size
+In the map below, we are visualizing centroids ext
+![screen shot 2018-02-14 at 2 18 10 pm](https://user-images.githubusercontent.com/1566273/36228777-6d3517c2-1192-11e8-8b73-4bc68b4e0fcf.png)
