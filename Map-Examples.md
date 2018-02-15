@@ -42,11 +42,39 @@ color: ramp($cause_descrip,Prism)
 ```
 ![screen shot 2018-02-14 at 3 39 06 pm](https://user-images.githubusercontent.com/1566273/36232131-cc1e110c-119d-11e8-81b4-8a70cd066e5a.png)
 
-#### Color by feature type
+#### By most common category
 
+To color features by the most common category, you can use a [metadata operator](LINK) or an [aggregation operator](LINK).
 
+The map below uses the metadata operator `top` to retrieve the top 4 values in the `cause_descrip` field. Each category is colored with a unique color and all other features are colored as other.
 
-### Color by Numbers
+```
+width: 3
+color: ramp(top($cause_descrip,4),Prism)
+```
+![screen shot 2018-02-15 at 2 04 07 pm](https://user-images.githubusercontent.com/1566273/36280954-32d5a660-1259-11e8-9ed7-39bd970ef7cc.png)
+
+The map below uses the aggregation operator `MODE` to 
+
+```
+width: 3
+color: ramp(MODE($cause_descrip),Prism)
+```
+![screen shot 2018-02-15 at 2 09 54 pm](https://user-images.githubusercontent.com/1566273/36281190-fd346770-1259-11e8-9353-ef35fff451d3.png)
+
+#### By attribute value
+
+To map colors to particular categories, use `buckets`.
+
+The map below colors fires that were caused by lightning or arson and all other categories are colored as other.
+
+```
+width: 3
+color: ramp(buckets($cause_descrip,"Lightning","Arson"),Prism)
+```
+![screen shot 2018-02-15 at 2 29 01 pm](https://user-images.githubusercontent.com/1566273/36281906-9bc451c8-125c-11e8-872c-791b7e47a514.png)
+
+### Color by Value: Numbers
 #### Classed
 To classify  
 
