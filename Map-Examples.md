@@ -3,9 +3,13 @@
 This guide provides guidance to create a variety of common and more advanced thematic map types with CARTO GL.
 
 ## Points
-The maps below visualize centroids of fire perimeters in California between 1950-2016. Using these points as an example, we can begin to explore the capabilities inside of CARTO GL for data-driven visualizations. 
+Using the examples below, we can begin to explore the capabilities inside of CARTO GL for data-driven point visualizations. 
 
-_Note: These examples show a subset of the original fire perimeters database from [CAL FIRE](http://frap.fire.ca.gov/data/frapgisdata-sw-fireperimeters_download)._
+Category data:
+- a subset the fire perimeters database from [CAL FIRE](http://frap.fire.ca.gov/data/frapgisdata-sw-fireperimeters_download)
+
+Numeric data:
+- US County centroids with total population
 
 ### Simple Rendering
 #### Size
@@ -74,11 +78,45 @@ color: ramp(buckets($cause_descrip,"Lightning","Arson"),Prism)
 ```
 ![screen shot 2018-02-15 at 2 29 01 pm](https://user-images.githubusercontent.com/1566273/36281906-9bc451c8-125c-11e8-872c-791b7e47a514.png)
 
-### Color by Value: Numbers
-#### Classed
-To classify  
+### Color and Size by Value: Numbers
 
-#### Unclassed
+There are a variety of ways to symbolize points using numeric attributes.
+
+#### Classed Color
+Use an [available classification method](LINK), to group features into a defined set of bins and color them using a sequential color scheme.
+
+```
+width:  3
+color: ramp(quantiles($total_pop,5),Emrld)
+```
+![screen shot 2018-02-15 at 2 59 39 pm](https://user-images.githubusercontent.com/1566273/36283177-e2bb2aee-1260-11e8-9a48-147b2a193a0a.png)
+
+#### Classed Size
+TBD
+
+#### Unclassed Color
+
+```
+width: 3
+color: ramp(linear($total_pop,1000,500000),ag_sunset)
+```
+![screen shot 2018-02-15 at 3 34 18 pm](https://user-images.githubusercontent.com/1566273/36285405-a5c20e98-1268-11e8-9c7a-5598ad0438cd.png)
+
+#### Unlcassed Size
+
+```
+width: sqrt($total_pop/10000)
+color: hsv(0.6,0.6,1)
+```
+![screen shot 2018-02-15 at 4 07 23 pm](https://user-images.githubusercontent.com/1566273/36285823-5c0f03da-126a-11e8-9444-2879b3ad9996.png)
+
+```
+width: $diameter/10
+color: hsv(0.4,0.5,0.8)
+```
+![screen shot 2018-02-15 at 4 06 27 pm](https://user-images.githubusercontent.com/1566273/36285786-374eb2de-126a-11e8-8c0f-00cbc78a1782.png)
 
 #### Manual Classification
+
+
  
