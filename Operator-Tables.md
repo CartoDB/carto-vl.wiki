@@ -12,3 +12,30 @@
 | `sin, cos, tan` | Sin, Cosine, Tangent | `width: sin($amount)`  |
 | `sign`          | Signum               | `width: sign($amount)` |
 
+## Cluster Operators
+
+| Operator | Description       | Example |
+|----------|-------------------|---------|
+| `AVG`    | Average value     |         |
+| `MIN`    | Minimum value     |         |
+| `MAX`    | Maximum value     |         |
+| `MODE`   | Most common value |         |
+| `SUM`    | Add values        |         |
+
+## Classification Operators
+
+
+| Operator    | Description                                           | Example |
+|-------------|-------------------------------------------------------|---------|
+| `buckets`   | Assign manual classes for numeric or categorical data |         |
+| `quantiles` | Quantiles                                             |         |
+| `equal`     | Equal Interval                                        |         |
+| `stdev`     | Standard Deviation                                    |         |
+| `optimal`   | Optimal                                               |         |
+
+## Metadata Operators
+
+| Operator      | Description                       | Example                                                                      |
+|---------------|-----------------------------------|------------------------------------------------------------------------------|
+| `viewportMAX` | Maximum value in current viewport | color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld) |
+| `viewportMIN` | Minimum value in current viewport | color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld) |
