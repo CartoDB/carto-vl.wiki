@@ -37,5 +37,5 @@
 
 | Operator      | Description                       | Example                                                                      |
 |---------------|-----------------------------------|------------------------------------------------------------------------------|
-| `viewportMAX` | Maximum value in current viewport | color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld) |
-| `viewportMIN` | Minimum value in current viewport | color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld) |
+| `viewportMAX` | Maximum value in current viewport | `color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld)` |
+| `viewportMIN` | Minimum value in current viewport | `color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld)` |
