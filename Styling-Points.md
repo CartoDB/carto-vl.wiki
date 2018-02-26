@@ -2,25 +2,15 @@
 
 This guide walks through making a variety of common thematic map types for points.
 
-## Point Style Properties
+## Point Styling Properties
 
-| Property      	| Description                            	| Example                   	|
-|---------------	|----------------------------------------	|---------------------------	|
-| `width`       	| Width of point                         	| `width: 5`                	|
-| `color`       	| Color of point                         	| `color: hsv(0.1,1,1)`     	|
-| `strokeColor` 	| Color of point stroke                  	| `strokeColor: hsv(0,0,0)` 	|
-| `strokeWidth` 	| Width of point stroke                  	| `strokeWidth: 2`          	|
-| `resolution`  	| Clustering Resolution                  	| `resolution: 2`           	|
-| `order`       	| Drawing order of points based on width 	| `order: desc(width())`    	|
-| `zoom()`      	| Point width adjusted through zoom      	|                           	|
-
-+ Point Size
-+ Point Width
-+ Point Stroke Width
-+ Point Stroke Color
-+ Cluster Resolution
-+ Point Draw Order
-+ Zoom Dependent Point Size
++ [Point Size](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-size)
++ [Point Color](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-color)
++ [Point Stroke Width](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-stroke-width)
++ [Point Stroke Color](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-stroke-color)
++ [Cluster Resolution](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#cluster-resolution)
++ [Point Draw Order](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-draw-order)
++ [Zoom Dependent Point Size](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#zoom-dependent-point-size)
 
 ### Point Size
 
