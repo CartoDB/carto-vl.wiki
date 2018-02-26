@@ -10,12 +10,17 @@
 | `strokeColor` 	| Color of point stroke                  	| `strokeColor: hsv(0,0,0)` 	|
 | `resolution`  	| Clustering Resolution                  	| `resolution: 2`           	|
 | `order`       	| Drawing order of points based on width 	| `order: desc(width())`    	|
-| `zoom()`      	| Point width adjusted through zoom      	|                           	|
 
 ## Polygons
 ## Lines
 
 # Operators
++ [Mathematical Operators](https://github.com/CartoDB/renderer-prototype/wiki/Styling-and-Operator-Tables#mathematical-operators)
++ [Cluster Operators](https://github.com/CartoDB/renderer-prototype/wiki/Styling-and-Operator-Tables#cluster-operators)
++ [Classification Operators](https://github.com/CartoDB/renderer-prototype/wiki/Styling-and-Operator-Tables#classification-operators)
++ [Metadata Operators](https://github.com/CartoDB/renderer-prototype/wiki/Styling-and-Operator-Tables#metadata-operators)
++ [Blend Operators](https://github.com/CartoDB/renderer-prototype/wiki/Styling-and-Operator-Tables#blend-operators)
+
 ## Mathematical Operators
 
 | Operator      | Description          | Example             |
