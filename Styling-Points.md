@@ -2,7 +2,7 @@
 
 This guide walks through making a variety of common thematic map types for points.
 
-## Point Styling Properties
+## Styling Properties
 
 + [Point Size](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-size)
 + [Point Color](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-color)
@@ -69,6 +69,13 @@ resolution: 5
 
 ### Basic Syntax
 
+#### Acess Attributes
+Whether an attribute is a string or number, append it with a `$` to access:
+```
+$category (string)
+$amount (number)
+```
+#### Color by Attribute
 To color features by a string, use a `ramp()` including the attribute name appended with a `$` and a [CARTOColor Qualitative Scheme](https://github.com/CartoDB/CartoColor/wiki/CARTOColor-Scheme-Names).
 
 `color: ramp($attribute,colorscheme)`
