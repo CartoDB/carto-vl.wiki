@@ -33,7 +33,7 @@ To color features by a string, use a `ramp()` including the attribute name appen
 
 `color: ramp($attribute,colorscheme)`
  
-The map below assigns a unique color to each category value in the `cause_descrip` field using a qualitative CARTOColor scheme `Prism`.
+The map below assigns a unique color to each category value in the `cause_descrip` field using a qualitative CARTOColor scheme `Prism`. By default, features with different `cause_descrip` are not aggregated together. 
 
 ```
 width: 3
