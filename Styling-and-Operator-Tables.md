@@ -1,6 +1,6 @@
 # Styling Properties
 
-## Point Styling
+## Points
 
 | Property      	| Description                            	| Example                   	|
 |---------------	|----------------------------------------	|---------------------------	|
@@ -12,8 +12,8 @@
 | `order`       	| Drawing order of points based on width 	| `order: desc(width())`    	|
 | `zoom()`      	| Point width adjusted through zoom      	|                           	|
 
-## Polygon Styling
-## Line Styling
+## Polygons
+## Lines
 
 # Operators
 ## Mathematical Operators
