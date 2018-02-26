@@ -27,12 +27,13 @@ color: hsv(0.1,1,1)
 + [Most common category](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-most-common-category)
 + [Attribute values](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-attribute-value)
 
-### Basic
+### Basic Syntax
 
-To color features by a string, use a `ramp()` including the attribute name appended with a `$` and a [CARTOColor Scheme](https://github.com/CartoDB/CartoColor/wiki/CARTOColor-Scheme-Names).
+To color features by a string, use a `ramp()` including the attribute name appended with a `$` and a [CARTOColor Qualitative Scheme](https://github.com/CartoDB/CartoColor/wiki/CARTOColor-Scheme-Names).
 
 `color: ramp($attribute,colorscheme)`
- 
+
+### Unique values  
 The map below assigns a unique color to each category value in the `cause_descrip` field using a qualitative CARTOColor scheme `Prism`. By default, features with different `cause_descrip` are not aggregated together. 
 
 ```
@@ -41,7 +42,7 @@ color: ramp($cause_descrip,Prism)
 ```
 ![screen shot 2018-02-14 at 3 39 06 pm](https://user-images.githubusercontent.com/1566273/36232131-cc1e110c-119d-11e8-81b4-8a70cd066e5a.png)
 
-### By most common category
+### Most common category
 
 To color features by the most common category, you can use a [metadata operator](https://github.com/CartoDB/renderer-prototype/wiki/Operator-Tables#metadata-operators) or an [aggregation operator](LINK).
 
@@ -63,7 +64,7 @@ color: ramp(MODE($cause_descrip),Prism)
 ```
 ![screen shot 2018-02-15 at 2 09 54 pm](https://user-images.githubusercontent.com/1566273/36281190-fd346770-1259-11e8-9353-ef35fff451d3.png)
 
-### By attribute value
+### Attribute values
 
 To map colors to particular categories, use the [classification operator](https://github.com/CartoDB/renderer-prototype/wiki/Operator-Tables#classification-operators) `buckets`.
 
