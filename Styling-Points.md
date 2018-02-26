@@ -6,16 +6,21 @@ This guide walks through making a variety of common thematic map types for point
 
 | Property      	| Description                            	| Example                   	|
 |---------------	|----------------------------------------	|---------------------------	|
-| `color`       	| Color of point                         	| `color: hsv(0.1,1,1)`     	|
 | `width`       	| Width of point                         	| `width: 5`                	|
+| `color`       	| Color of point                         	| `color: hsv(0.1,1,1)`     	|
 | `strokeColor` 	| Color of point stroke                  	| `strokeColor: hsv(0,0,0)` 	|
 | `strokeWidth` 	| Width of point stroke                  	| `strokeWidth: 2`          	|
 | `resolution`  	| Clustering Resolution                  	| `resolution: 2`           	|
 | `order`       	| Drawing order of points based on width 	| `order: desc(width())`    	|
 | `zoom()`      	| Point width adjusted through zoom      	|                           	|
 
-
-### Basic Syntax
++ Point Size
++ Point Width
++ Point Stroke Width
++ Point Stroke Color
++ Cluster Resolution
++ Point Draw Order
++ Zoom Dependent Point Size
 
 ### Point Size
 
@@ -36,9 +41,34 @@ color: hsv(0.1,1,1)
 ```
 ![screen shot 2018-02-14 at 3 12 01 pm](https://user-images.githubusercontent.com/1566273/36230948-75b88882-1199-11e8-9d60-713c1e3905e3.png)
 
-### Point Stroke Color
 ### Point Stroke Width
+
+```
+width: 5
+color: hsv(0.1,1,1)
+strokeWidth: 1
+```
+![screen shot 2018-02-26 at 1 25 01 pm](https://user-images.githubusercontent.com/1566273/36693430-80841cf0-1af8-11e8-969d-9effd3bd4537.png)
+
+### Point Stroke Color
+
+```
+width: 5
+color: hsv(0.1,1,1)
+strokeWidth: 1
+strokeColor: hsv(1,1,1)
+```
+![screen shot 2018-02-26 at 1 26 24 pm](https://user-images.githubusercontent.com/1566273/36693502-b2e1d0f2-1af8-11e8-907d-ce5a31e5ddfa.png)
+
 ### Cluster Resolution
+Points are clustered within the defined resolution and the placement of the point is based on the properties of all points in the defined cluster resolution.
+
+```
+width: 5
+resolution: 5
+```
+![screen shot 2018-02-26 at 1 52 36 pm](https://user-images.githubusercontent.com/1566273/36694680-618d0d76-1afc-11e8-8d32-b46cd8337e7f.png)
+
 ### Point Draw Order
 ### Zoom Dependent Point Size
 
