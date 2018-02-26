@@ -56,3 +56,12 @@
 |---------------|-----------------------------------|------------------------------------------------------------------------------|
 | `viewportMAX` | Maximum value in current viewport | `color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld)` |
 | `viewportMIN` | Minimum value in current viewport | `color: ramp(linear($amount,viewportMAX($amount),viewportMIN($amount)),emrld)` |
+
+## Blend Operators
+
+| Operator 	| Description 	| Example 	|
+|----------	|-------------	|---------	|
+| `linear` 	|             	|         	|
+| `cubic`  	|             	|         	|
+| `blend`  	|             	|         	|
+| `zoom()`   	|             	|         	|
