@@ -2,6 +2,10 @@
 
 This guide walks through making a variety of common thematic map types for points.
 
++ [Styling Properties](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#styling-properties)
++ [Color by Value: String](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#color-by-value-string)
++ [Color and Size by Value: Number](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#color-by-value-string)
+
 ## Styling Properties
 
 + [Point Size](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-size)
@@ -59,11 +63,12 @@ resolution: 5
 ![screen shot 2018-02-26 at 1 52 36 pm](https://user-images.githubusercontent.com/1566273/36694680-618d0d76-1afc-11e8-8d32-b46cd8337e7f.png)
 
 ### Point Draw Order
-### Zoom Dependent Point Size
+
 
 ## Color by Value: String
 + [Basic Syntax](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#basic-syntax)
-+ [Most common category](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-most-common-category)
++ [Unique Values](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#unique-values)
++ [Most Common Category](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-most-common-category)
 + [Attribute values](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-attribute-value)
 
 ### Basic Syntax
@@ -79,7 +84,7 @@ To color features by a string, use a `ramp()` including the attribute name appen
 
 `color: ramp($attribute,colorscheme)`
 
-### Unique values  
+### Unique Values  
 The map below assigns a unique color to each category value in the `cause_descrip` field using a qualitative CARTOColor scheme `Prism`. By default, features with different `cause_descrip` are not aggregated together. 
 
 ```
@@ -110,7 +115,7 @@ color: ramp(MODE($cause_descrip),Prism)
 ```
 ![screen shot 2018-02-15 at 2 09 54 pm](https://user-images.githubusercontent.com/1566273/36281190-fd346770-1259-11e8-9353-ef35fff451d3.png)
 
-### Attribute values
+### Attribute Values
 
 To map colors to particular categories, use the [classification operator](https://github.com/CartoDB/renderer-prototype/wiki/Operator-Tables#classification-operators) `buckets`.
 
