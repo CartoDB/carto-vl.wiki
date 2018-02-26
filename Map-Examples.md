@@ -93,7 +93,7 @@ color: ramp(linear($total_pop,1000,500000),ag_sunset)
 ```
 ![screen shot 2018-02-15 at 3 34 18 pm](https://user-images.githubusercontent.com/1566273/36285405-a5c20e98-1268-11e8-9c7a-5598ad0438cd.png)
 
-### Unlcassed Size
+## Unlcassed Size
 
 ```
 width: sqrt($total_pop/10000)
