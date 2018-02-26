@@ -39,7 +39,7 @@ color: ramp($cause_descrip,Prism)
 
 ### By most common category
 
-To color features by the most common category, you can use a [metadata operator](LINK) or an [aggregation operator](LINK).
+To color features by the most common category, you can use a [metadata operator](https://github.com/CartoDB/renderer-prototype/wiki/Operator-Tables#metadata-operators) or an [aggregation operator](LINK).
 
 The map below uses the metadata operator `top` to retrieve the top 4 values in the `cause_descrip` field. Each category is colored with a unique color and all other features are colored as other.
 
@@ -59,7 +59,7 @@ color: ramp(MODE($cause_descrip),Prism)
 
 ### By attribute value
 
-To map colors to particular categories, use `buckets`.
+To map colors to particular categories, use the [classification operator](https://github.com/CartoDB/renderer-prototype/wiki/Operator-Tables#classification-operators) `buckets`.
 
 The map below colors fires that were caused by `Lightning` or `Arson` and all other categories are colored as other.
 
