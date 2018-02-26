@@ -1,3 +1,21 @@
+# Styling Properties
+
+## Point Styling
+
+| Property      	| Description                            	| Example                   	|
+|---------------	|----------------------------------------	|---------------------------	|
+| `width`       	| Width of point                         	| `width: 5`                	|
+| `color`       	| Color of point                         	| `color: hsv(0.1,1,1)`     	|
+| `strokeWidth` 	| Width of point stroke                  	| `strokeWidth: 2`          	|
+| `strokeColor` 	| Color of point stroke                  	| `strokeColor: hsv(0,0,0)` 	|
+| `resolution`  	| Clustering Resolution                  	| `resolution: 2`           	|
+| `order`       	| Drawing order of points based on width 	| `order: desc(width())`    	|
+| `zoom()`      	| Point width adjusted through zoom      	|                           	|
+
+## Polygon Styling
+## Line Styling
+
+# Operators
 ## Mathematical Operators
 
 | Operator      | Description          | Example             |
