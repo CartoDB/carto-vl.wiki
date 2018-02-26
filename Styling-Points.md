@@ -83,7 +83,8 @@ There are a variety of ways to symbolize points using numeric attributes.
 + [Classed size](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#classed-size)
 + [Unclassed color](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#unclassed-color)
 + [Unlcassed size](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#unlcassed-size)
-+ 
++ [Manual Classed Color](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#manual-classed-color)
++ [Manual Classed Size](
 
 
 ### Classed Color
@@ -120,11 +121,13 @@ color: hsv(0.4,0.5,0.8)
 ```
 ![screen shot 2018-02-15 at 4 06 27 pm](https://user-images.githubusercontent.com/1566273/36285786-374eb2de-126a-11e8-8c0f-00cbc78a1782.png)
 
-### Manual Classed Color
+### Manually Classed Color
 
 ```
 width: 5
 color: ramp(buckets($price,50,100,500,1000),sunset)
 ```
 ![screen shot 2018-02-26 at 11 06 57 am](https://user-images.githubusercontent.com/1566273/36686931-3f42422a-1ae5-11e8-896b-39dcf045e466.png)
- 
+
+### Manually Classed Size
+TBD 
