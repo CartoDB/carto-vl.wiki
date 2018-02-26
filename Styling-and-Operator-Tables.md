@@ -14,6 +14,12 @@
 ## Polygons
 ## Lines
 
+# Color Utilities
+
+## Opacity
+
+## Color Constructor
+
 # Operators
 + [Mathematical Operators](https://github.com/CartoDB/renderer-prototype/wiki/Styling-and-Operator-Tables#mathematical-operators)
 + [Cluster Operators](https://github.com/CartoDB/renderer-prototype/wiki/Styling-and-Operator-Tables#cluster-operators)
