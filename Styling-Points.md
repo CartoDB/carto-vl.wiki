@@ -10,7 +10,6 @@ This guide walks through making a variety of common thematic map types for point
 + [Point Stroke Color](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-stroke-color)
 + [Cluster Resolution](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#cluster-resolution)
 + [Point Draw Order](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#point-draw-order)
-+ [Zoom Dependent Point Size](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#zoom-dependent-point-size)
 
 ### Point Size
 
@@ -156,17 +155,24 @@ color: ramp(linear($total_pop,1000,500000),ag_sunset)
 
 ## Unlcassed Size
 
+### Mathematical Operator
 ```
 width: sqrt($total_pop/10000)
 color: hsv(0.6,0.6,1)
 ```
 ![screen shot 2018-02-15 at 4 07 23 pm](https://user-images.githubusercontent.com/1566273/36285823-5c0f03da-126a-11e8-9444-2879b3ad9996.png)
 
+### Attribute Value
 ```
 width: $diameter/10
 color: hsv(0.4,0.5,0.8)
 ```
 ![screen shot 2018-02-15 at 4 06 27 pm](https://user-images.githubusercontent.com/1566273/36285786-374eb2de-126a-11e8-8c0f-00cbc78a1782.png)
+
+### Blend Operator
+```
+width: blend(5,20,$gis_acres/10000)
+```
 
 ### Manually Classed Color
 
