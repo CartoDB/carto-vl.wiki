@@ -23,6 +23,10 @@ color: hsv(0.1,1,1)
 ![screen shot 2018-02-14 at 3 12 01 pm](https://user-images.githubusercontent.com/1566273/36230948-75b88882-1199-11e8-9d60-713c1e3905e3.png)
 
 ## Color by Value: String
++ [Basic](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#basic)
++ [Most common category](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-most-common-category)
++ [Attribute values](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-attribute-value)
+
 ### Basic
 
 To color features by a string, use a `ramp()` including the attribute name appended with a `$` and a [CARTOColor Scheme](https://github.com/CartoDB/CartoColor/wiki/CARTOColor-Scheme-Names).
@@ -70,8 +74,12 @@ color: ramp(buckets($cause_descrip,"Lightning","Arson"),Prism)
 ![screen shot 2018-02-15 at 2 29 01 pm](https://user-images.githubusercontent.com/1566273/36281906-9bc451c8-125c-11e8-872c-791b7e47a514.png)
 
 ## Color and Size by Value: Numbers
-
 There are a variety of ways to symbolize points using numeric attributes.
+
++ [Classed color](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#classed-color)
++ [Classed size](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#classed-size)
++ 
+
 
 ### Classed Color
 Use an [available classification method](LINK), to group features into a defined set of bins and color them using a sequential color scheme.
@@ -85,7 +93,7 @@ color: ramp(quantiles($total_pop,5),Emrld)
 ### Classed Size
 TBD
 
-#### Unclassed Color
+### Unclassed Color
 
 ```
 width: 3
