@@ -2,10 +2,24 @@
 
 This guide walks through making a variety of common thematic map types for points.
 
-## Simple Rendering
-### Size
+## Point Style Properties
 
-To adjust the point size, use the `width` property. Other properties like point color render using CARTO GL's [defaults](link). 
+| Property      	| Description                            	| Example                   	|
+|---------------	|----------------------------------------	|---------------------------	|
+| `color`       	| Color of point                         	| `color: hsv(0.1,1,1)`     	|
+| `width`       	| Width of point                         	| `width: 5`                	|
+| `strokeColor` 	| Color of point stroke                  	| `strokeColor: hsv(0,0,0)` 	|
+| `strokeWidth` 	| Width of point stroke                  	| `strokeWidth: 2`          	|
+| `resolution`  	| Clustering Resolution                  	| `resolution: 2`           	|
+| `order`       	| Drawing order of points based on width 	| `order: desc(width())`    	|
+| `zoom()`      	| Point width adjusted through zoom      	|                           	|
+
+
+### Basic Syntax
+
+### Point Size
+
+To adjust the point size, use the `width` property.
 
 ```
 width: 3
@@ -13,7 +27,7 @@ width: 3
 
 ![screen shot 2018-02-14 at 2 56 20 pm](https://user-images.githubusercontent.com/1566273/36230312-42eb9d06-1197-11e8-9989-27276334aa13.png)
 
-### Color
+### Point Color
 Use the `color` property to color features with one of CARTO GL's [supported color spaces](LINK).
 
 ```
@@ -22,8 +36,14 @@ color: hsv(0.1,1,1)
 ```
 ![screen shot 2018-02-14 at 3 12 01 pm](https://user-images.githubusercontent.com/1566273/36230948-75b88882-1199-11e8-9d60-713c1e3905e3.png)
 
+### Point Stroke Color
+### Point Stroke Width
+### Cluster Resolution
+### Point Draw Order
+### Zoom Dependent Point Size
+
 ## Color by Value: String
-+ [Basic](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#basic)
++ [Basic Syntax](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#basic-syntax)
 + [Most common category](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-most-common-category)
 + [Attribute values](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#by-attribute-value)
 
