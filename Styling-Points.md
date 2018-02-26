@@ -83,8 +83,8 @@ There are a variety of ways to symbolize points using numeric attributes.
 + [Classed size](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#classed-size)
 + [Unclassed color](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#unclassed-color)
 + [Unlcassed size](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#unlcassed-size)
-+ [Manual Classed Color](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#manual-classed-color)
-+ [Manual Classed Size](
++ [Manual Classed Color](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#manually-classed-color)
++ [Manual Classed Size](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#manually-classed-size)
 
 
 ### Classed Color
