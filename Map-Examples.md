@@ -1,18 +1,9 @@
 ## About this Guide
 
-This guide provides guidance to create a variety of common and more advanced thematic map types with CARTO GL.
+This guide walks through making a variety of common thematic map types for points.
 
-## Points
-Using the examples below, we can begin to explore the capabilities inside of CARTO GL for data-driven point visualizations. 
-
-Category data:
-- a subset the fire perimeters database from [CAL FIRE](http://frap.fire.ca.gov/data/frapgisdata-sw-fireperimeters_download)
-
-Numeric data:
-- US County centroids with total population
-
-### Simple Rendering
-#### Size
+## Simple Rendering
+### Size
 
 To adjust the point size, use the `width` property. Other properties like point color render using CARTO GL's [defaults](link). 
 
@@ -22,7 +13,7 @@ width: 3
 
 ![screen shot 2018-02-14 at 2 56 20 pm](https://user-images.githubusercontent.com/1566273/36230312-42eb9d06-1197-11e8-9989-27276334aa13.png)
 
-#### Color
+### Color
 Use the `color` property to color features with one of CARTO GL's [supported color spaces](LINK).
 
 ```
@@ -31,8 +22,8 @@ color: hsv(0.1,1,1)
 ```
 ![screen shot 2018-02-14 at 3 12 01 pm](https://user-images.githubusercontent.com/1566273/36230948-75b88882-1199-11e8-9d60-713c1e3905e3.png)
 
-### Color by Value: String
-#### Basic
+## Color by Value: String
+### Basic
 
 To color features by a string, use a `ramp()` including the attribute name appended with a `$` and a [CARTOColor Scheme](https://github.com/CartoDB/CartoColor/wiki/CARTOColor-Scheme-Names).
 
@@ -46,7 +37,7 @@ color: ramp($cause_descrip,Prism)
 ```
 ![screen shot 2018-02-14 at 3 39 06 pm](https://user-images.githubusercontent.com/1566273/36232131-cc1e110c-119d-11e8-81b4-8a70cd066e5a.png)
 
-#### By most common category
+### By most common category
 
 To color features by the most common category, you can use a [metadata operator](LINK) or an [aggregation operator](LINK).
 
@@ -66,11 +57,11 @@ color: ramp(MODE($cause_descrip),Prism)
 ```
 ![screen shot 2018-02-15 at 2 09 54 pm](https://user-images.githubusercontent.com/1566273/36281190-fd346770-1259-11e8-9353-ef35fff451d3.png)
 
-#### By attribute value
+### By attribute value
 
 To map colors to particular categories, use `buckets`.
 
-The map below colors fires that were caused by lightning or arson and all other categories are colored as other.
+The map below colors fires that were caused by `Lightning` or `Arson` and all other categories are colored as other.
 
 ```
 width: 3
@@ -78,11 +69,11 @@ color: ramp(buckets($cause_descrip,"Lightning","Arson"),Prism)
 ```
 ![screen shot 2018-02-15 at 2 29 01 pm](https://user-images.githubusercontent.com/1566273/36281906-9bc451c8-125c-11e8-872c-791b7e47a514.png)
 
-### Color and Size by Value: Numbers
+## Color and Size by Value: Numbers
 
 There are a variety of ways to symbolize points using numeric attributes.
 
-#### Classed Color
+### Classed Color
 Use an [available classification method](LINK), to group features into a defined set of bins and color them using a sequential color scheme.
 
 ```
@@ -91,7 +82,7 @@ color: ramp(quantiles($total_pop,5),Emrld)
 ```
 ![screen shot 2018-02-15 at 2 59 39 pm](https://user-images.githubusercontent.com/1566273/36283177-e2bb2aee-1260-11e8-9a48-147b2a193a0a.png)
 
-#### Classed Size
+### Classed Size
 TBD
 
 #### Unclassed Color
@@ -102,7 +93,7 @@ color: ramp(linear($total_pop,1000,500000),ag_sunset)
 ```
 ![screen shot 2018-02-15 at 3 34 18 pm](https://user-images.githubusercontent.com/1566273/36285405-a5c20e98-1268-11e8-9c7a-5598ad0438cd.png)
 
-#### Unlcassed Size
+### Unlcassed Size
 
 ```
 width: sqrt($total_pop/10000)
@@ -116,7 +107,7 @@ color: hsv(0.4,0.5,0.8)
 ```
 ![screen shot 2018-02-15 at 4 06 27 pm](https://user-images.githubusercontent.com/1566273/36285786-374eb2de-126a-11e8-8c0f-00cbc78a1782.png)
 
-#### Manual Classification
+### Manual Classification
 
 ```
 width: 5
