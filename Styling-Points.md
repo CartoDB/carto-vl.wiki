@@ -64,6 +64,9 @@ resolution: 5
 
 ### Point Draw Order
 
+```
+order: desc(width())
+```
 
 ## Color by Value: String
 + [Basic Syntax](https://github.com/CartoDB/renderer-prototype/wiki/Styling-Points#basic-syntax)
