@@ -118,5 +118,9 @@ color: hsv(0.4,0.5,0.8)
 
 #### Manual Classification
 
-
+```
+width: 5
+color: ramp(buckets($price,50,100,500,1000),sunset)
+```
+![screen shot 2018-02-26 at 11 06 57 am](https://user-images.githubusercontent.com/1566273/36686931-3f42422a-1ae5-11e8-896b-39dcf045e466.png)
  
