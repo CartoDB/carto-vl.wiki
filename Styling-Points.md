@@ -80,6 +80,8 @@ There are a variety of ways to symbolize points using numeric attributes.
 
 + [Classed color](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#classed-color)
 + [Classed size](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#classed-size)
++ [Unclassed color](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#unclassed-color)
++ [Unlcassed size](https://github.com/CartoDB/renderer-prototype/wiki/Map-Examples#unlcassed-size)
 + 
 
 
@@ -117,7 +119,7 @@ color: hsv(0.4,0.5,0.8)
 ```
 ![screen shot 2018-02-15 at 4 06 27 pm](https://user-images.githubusercontent.com/1566273/36285786-374eb2de-126a-11e8-8c0f-00cbc78a1782.png)
 
-### Manual Classification
+### Manual Classed Color
 
 ```
 width: 5
