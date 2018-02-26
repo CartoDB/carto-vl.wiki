@@ -45,6 +45,7 @@ color: ramp($cause_descrip,Prism)
 
 To color features by the most common category, you can use a [metadata operator](https://github.com/CartoDB/renderer-prototype/wiki/Operator-Tables#metadata-operators) or an [aggregation operator](LINK).
 
+#### Metadata Operator
 The map below uses the metadata operator `top` to retrieve the top 4 values in the `cause_descrip` field. Each category is colored with a unique color and all other features are colored as other.
 
 ```
@@ -53,7 +54,8 @@ color: ramp(top($cause_descrip,4),Prism)
 ```
 ![screen shot 2018-02-15 at 2 04 07 pm](https://user-images.githubusercontent.com/1566273/36280954-32d5a660-1259-11e8-9ed7-39bd970ef7cc.png)
 
-The map below uses the aggregation operator `MODE` to 
+#### Aggregation Operator
+The map below uses the aggregation operator `MODE` coloring features by the mode of the `cause_descrip` field.
 
 ```
 width: 3
