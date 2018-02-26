@@ -24,13 +24,13 @@
 
 ## Classification Operators
 
-| Operator    | Description                                           | Example                                                                                                                  |
-|-------------|-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| `buckets`   | Assign manual classes for numeric or categorical data | `color: ramp(buckets($price,50,100,500,1000),Sunset)`   `color: ramp(buckets($cause_descrip,"Lightning","Arson"),Prism)` |
-| `quantiles` | Quantiles                                             | `color: ramp(quantiles($total_pop,5),Emrld)`                                                                             |
-| `equal`     | Equal Interval                                        |                                                                                                                          |
-| `stdev`     | Standard Deviation                                    |                                                                                                                          |
-| `optimal`   | Optimal                                               |                                                                                                                          |
+| Operator    	| Description                                           	| Example                                                                                                                  	|
+|-------------	|-------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------	|
+| `buckets`   	| Assign manual classes for numeric or categorical data 	| `color: ramp(buckets($price,50,100,500,1000),Sunset)`   `color: ramp(buckets($cause_descrip,"Lightning","Arson"),Prism)` 	|
+| `quantiles` 	| Quantiles                                             	| `color: ramp(quantiles($total_pop,5),Emrld)`                                                                             	|
+| `equal`     	| Equal Interval                                        	|                                                                                                                          	|
+| `stdev`     	| Standard Deviation                                    	|                                                                                                                          	|
+| `optimal`   	| Optimal                                               	|                                                                                                                          	|
 
 ## Metadata Operators
 
