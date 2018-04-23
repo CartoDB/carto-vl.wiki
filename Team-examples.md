@@ -4,6 +4,7 @@
 + [Map](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoibG9jYXRpb25zXzIwMThfdjIiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiAxLjVcbmNvbG9yOiByYW1wKGxpbmVhcigkbnVtLDEsNSksWyNmZjAwY2MsIzAwY2NmZl0pXG5maWx0ZXI6IHRvcnF1ZShsaW5lYXIoJGFuaW1hdGluZ19pZCwtMjAwLDE4MDApLDMsZmFkZSgwLjEsMC41KSkrMC4wNVxuIiwiZiI6eyJsbmciOjE4LjI0MzcyNjc0MTE4NTQ3LCJsYXQiOjE1LjExNDU2NjUyNzA2NDA1Nn0sImciOjF9)
 + [Data prep from @jsanz](https://gist.github.com/makella/9605b2dba4d5f52e92e75a99e5149684)
 #### Hightlights
+This map shows where attendees came from to CARTO Locations 2018 in Madrid. 
 + Animated lines!
 + Custom colors (Locations colors) with interpolation
 
