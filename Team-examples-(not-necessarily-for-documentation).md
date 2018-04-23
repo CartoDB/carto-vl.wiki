@@ -1,5 +1,18 @@
 ## Animations
 
-+ [CARTO Locations MAD Attendees](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoibG9jYXRpb25zXzIwMThfdjIiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiAxLjVcbmNvbG9yOiByYW1wKGxpbmVhcigkbnVtLDEsNSksWyNmZjAwY2MsIzAwY2NmZl0pXG5maWx0ZXI6IHRvcnF1ZShsaW5lYXIoJGFuaW1hdGluZ19pZCwtMjAwLDE4MDApLDMsZmFkZSgwLjEsMC41KSkrMC4wNVxuIiwiZiI6eyJsbmciOjE4LjI0MzcyNjc0MTE4NTQ3LCJsYXQiOjE1LjExNDU2NjUyNzA2NDA1Nn0sImciOjF9)
+### CARTO Locations Madrid 2018 Attendee Map
++ [Map](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoibG9jYXRpb25zXzIwMThfdjIiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiAxLjVcbmNvbG9yOiByYW1wKGxpbmVhcigkbnVtLDEsNSksWyNmZjAwY2MsIzAwY2NmZl0pXG5maWx0ZXI6IHRvcnF1ZShsaW5lYXIoJGFuaW1hdGluZ19pZCwtMjAwLDE4MDApLDMsZmFkZSgwLjEsMC41KSkrMC4wNVxuIiwiZiI6eyJsbmciOjE4LjI0MzcyNjc0MTE4NTQ3LCJsYXQiOjE1LjExNDU2NjUyNzA2NDA1Nn0sImciOjF9)
++ [Data prep from @jsanz](https://gist.github.com/makella/9605b2dba4d5f52e92e75a99e5149684)
+#### Hightlights
++ Animated lines!
++ Custom colors (Locations colors) with interpolation
 
-+ [Data prep walkthrough from @jsanz](https://gist.github.com/makella/9605b2dba4d5f52e92e75a99e5149684)
+### Growth of Denver
++ [Map](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoiU0VMRUNUICogRlJPTSBwYXJjZWxzIiwiYiI6IiIsImMiOiJtYW1hdGFha2VsbGEiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6ImZpbHRlcjogKCggIHRvcnF1ZShsaW5lYXIoJGNjeXJibHQsIDE4NzMsIDIwMTgpLCAyMCwgZmFkZSgwLCAxMDAwMDApKSAgKzAuMSAgICkgYW5kIG5lcSgkY2N5cmJsdCwgMCkpXG5jb2xvcjogcmFtcChsaW5lYXIoKCR0b3RhbF92YWx1LyRhcmVhICksIDAsIChnbG9iYWxQZXJjZW50aWxlKCR0b3RhbF92YWx1LCA5OSkpLzEwMDAgICAgKSAgLCBhZ19zdW5zZXQpIiwiZiI6eyJsbmciOjIuMTcsImxhdCI6NDEuMzh9LCJnIjoxM30=)
+
+#### Highlights
++ Animated polygons!
++ Metadata operator (`globalpercentile`)
++ Bivariate: time = year built, color = price/sqft or sqmt (?)
+
+
