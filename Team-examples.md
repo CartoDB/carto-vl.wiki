@@ -16,6 +16,9 @@ This map shows where attendees came from to CARTO Locations 2018 in Madrid.
 + Metadata operator (`globalpercentile`)
 + Bivariate: time = year built, color = price/sqft or sqmt (?)
 
+### NYC Taxi Pickup/Dropoff
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoibnlfYm9yb3VnaHNfd2l0aF90YXhpIiwiYiI6IiIsImMiOiJtYW1hdGFha2VsbGEiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6ImZpbHRlcjogICB0b3JxdWUobGluZWFyKCR0aW1lLCB0aW1lKCcyMDEzLTAxLTAxVDAwOjAwOjAwWicpLHRpbWUoJzIwMTMtMDEtMjFUMDA6MjU6NTJaJykpLCA0MCwgZmFkZSgwLCAwLjMpKVxud2lkdGg6IDNcbmNvbG9yOiByYW1wKCR0eXBlLFtyZ2IoMjU1LCAwLCAyNTUpLHJnYigwLDI1NSwyNTUpXSlcblxuXG5cbiIsImYiOnsibG5nIjotNzMuOTc5NzY5NTk3NzE2MzEsImxhdCI6NDAuNzI2OTc1NDAzOTgwMTA2fSwiZyI6MTIuNTA4ODA0NTk1MjU2MDgyfQ==)
+
 ### Ocean bathymetry with movement effect
 + [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoiYmF0aHlfcG9pbnRzIiwiYiI6IiIsImMiOiJtYW1hdGFha2VsbGEiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IkBzcGVlZCA6IDMqbm93KCkrJGRuXG5cbndpZHRoOiA1XG5jb2xvcjogcmFtcChsaW5lYXIoJGRuLDAsMjU1KSx0ZWFsKVxuZmlsdGVyOiBzaW4oQHNwZWVkKSowLjUrMC41IiwiZiI6eyJsbmciOjkuMzkxNzkxMDI0MTYxNDIsImxhdCI6MTAuNjg5MDY4NjM4MTY1OTV9LCJnIjoxLjc1ODI0NzM1NTgxNzkxfQ==)
 
