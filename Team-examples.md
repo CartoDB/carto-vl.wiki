@@ -8,7 +8,7 @@ This map shows where attendees came from to CARTO Locations 2018 in Madrid.
 + Animated lines!
 + Custom colors (Locations colors) with interpolation
 
-### Growth of Denver
+### Denver parcel development over time
 + [Map](https://cartodb.github.io/carto-vl/example/mapbox.html#eyJhIjoiU0VMRUNUICogRlJPTSBwYXJjZWxzIiwiYiI6IiIsImMiOiJtYW1hdGFha2VsbGEiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6ImZpbHRlcjogKCggIHRvcnF1ZShsaW5lYXIoJGNjeXJibHQsIDE4NzMsIDIwMTgpLCAyMCwgZmFkZSgwLCAxMDAwMDApKSAgKzAuMSAgICkgYW5kIG5lcSgkY2N5cmJsdCwgMCkpXG5jb2xvcjogcmFtcChsaW5lYXIoKCR0b3RhbF92YWx1LyRhcmVhICksIDAsIChnbG9iYWxQZXJjZW50aWxlKCR0b3RhbF92YWx1LCA5OSkpLzEwMDAgICAgKSAgLCBhZ19zdW5zZXQpIiwiZiI6eyJsbmciOi0xMDQuOTc2Nzk5MzUyMjM1NSwibGF0IjozOS43NDA0NTE0NDAxNjEzNjV9LCJnIjoxMy44MTA5NTAzOTI5NzEzMzd9)
 
 #### Highlights
