@@ -25,8 +25,21 @@ This map shows where attendees came from to CARTO Locations 2018 in Madrid.
 ### Ocean bathymetry with movement effect
 + [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoiYmF0aHlfcG9pbnRzIiwiYiI6IiIsImMiOiJtYW1hdGFha2VsbGEiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IkBzcGVlZCA6IDMqbm93KCkrJGRuXG5cbndpZHRoOiA1XG5jb2xvcjogcmFtcChsaW5lYXIoJGRuLDAsMjU1KSx0ZWFsKVxuZmlsdGVyOiBzaW4oQHNwZWVkKSowLjUrMC41IiwiZiI6eyJsbmciOjkuMzkxNzkxMDI0MTYxNDIsImxhdCI6MTAuNjg5MDY4NjM4MTY1OTV9LCJnIjoxLjc1ODI0NzM1NTgxNzkxfQ==)
 
-### Hurricane Harvey rainfall animation (best on Voyager!)
-+ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoiaGFydmV5X3JhaW5fMDhfMjVfdG9fMDhfMzAiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6ImNvbG9yOiBvcGFjaXR5KHJhbXAobGluZWFyKCRxcGYsMC4wMSwxMCksYnVyZ3lsKSwkcXBmLzAuNzUpXG5maWx0ZXI6IHRvcnF1ZShsaW5lYXIoJGlzc3VlX3RpbWUsdGltZSgnMjAxNy0wOC0yNFQyMDoxNjoyM1onKSx0aW1lKCcyMDE3LTA4LTMxVDIwOjIzOjI3WicpKSw1LGZhZGUoMC44LDAuOCkpIiwiZiI6eyJsbmciOi05Ni40NzQ5OTI5Mzg5MjE1NiwibGF0IjozNC44NTg0MTg1NTY2MjQwMn0sImciOjQuMTIyOTIyMDM4MjQzMzA5fQ==)
+#### Highlights
+This map symbolizes ocean bathymetery. Since the ocean is forever active, and moving, we wanted to demonstrate how we could animate the points to give that sense of movement.
+
+### Hurricane Harvey rainfall animation
+
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoiaGFydmV5X3JhaW5fMDhfMjVfdG9fMDhfMzAiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6ImNvbG9yOiBvcGFjaXR5KHJhbXAobGluZWFyKCRxcGYsMC4wMSwxMCksYnVyZ3lsKSwkcXBmLzAuNzUpXG5maWx0ZXI6IHRvcnF1ZShsaW5lYXIoJGlzc3VlX3RpbWUsdGltZSgnMjAxNy0wOC0yNFQyMDoxNjoyM1onKSx0aW1lKCcyMDE3LTA4LTMxVDIwOjIzOjI3WicpKSw1LGZhZGUoMC44LDAuOCkpIiwiZiI6eyJsbmciOi05Ni40NzQ5OTI5Mzg5MjE1NiwibGF0IjozNC44NTg0MTg1NTY2MjQwMn0sImciOjQuMTIyOTIyMDM4MjQzMzA5LCJoIjoiVm95YWdlciJ9)
+
+#### Highlights
+Animated rainfall data from Hurrican Harvey between August 24 - August 29.
+
+### Hurricane Harvey sum of rainfall by county + value-by-alpha of pop/sqmi
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidGFibGVfMzAiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6ImNvbG9yOiBvcGFjaXR5KHJhbXAobGluZWFyKCRzdW1fcXBmLDEsMTIwKSx0ZW1wcyksKCRlX3RvdHBvcC8kYXJlYV9zcW1pKS81MDApXG5maWx0ZXI6IHRvcnF1ZShsaW5lYXIoJHN1bV9xcGYsMTQ0LjUsIDEuNSksNSxmYWRlKDAsMTAwKSkrMC4xIiwiZiI6eyJsbmciOi05Ni4wMjg3Njc2MDcwMzkzLCJsYXQiOjMwLjE1MDQwMTU0MTkwMzA1fSwiZyI6Ni44MDU2OTA1ODg5OTY5MjUsImgiOiJEYXJrTWF0dGVyIn0=)
+
+#### Highlights
+Rainfall totals from Hurricane Harvey aggregated to counties. The animation is based on total rainfall (would be better with day). Counties with more rain draw first to lower rainfall totals. The opacity is based off population density (total pop / area). The "brighter" polygons have higher populations.
 
 # Other
 
