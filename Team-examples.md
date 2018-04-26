@@ -45,6 +45,12 @@ Animated rainfall data from Hurrican Harvey between August 24 - August 29.
 #### Highlights
 Rainfall totals from Hurricane Harvey aggregated to counties. The animation is based on total rainfall (would be better with day). Counties with more rain draw first to lower rainfall totals. The opacity is based off population density (total pop / area). The "brighter" polygons have higher populations.
 
+### Historic state boundaries over time (1780-present)
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidXNfaGlzdHN0YXRldGVycl9nZW4wMDEiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6ImZpbHRlcjogXG50b3JxdWUobGluZWFyKCRzdGFydF9kYXRlLHRpbWUoJzE3ODAtMDktMDNUMDA6MDA6MDBaJyksdGltZSgnMjAwMC0xMi0zMVQwMDowMDowMFonKSksMzAsZmFkZSgwLjUsMTAwMCkpXG5hbmRcbnRvcnF1ZShsaW5lYXIoJGVuZF9kYXRlLCAgdGltZSgnMTc4MC0wOS0wM1QwMDowMDowMFonKSx0aW1lKCcyMDAwLTEyLTMxVDAwOjAwOjAwWicpKSwzMCxmYWRlKDEwMDAsMSkpXG5cbmNvbG9yOiByYW1wKCRuYW1lLFsjOGE2ZmE1LCMwN2E1YWIsIzc2Yjg5OCwjYWJjYzgzLCNkMGRkNzQsI2RmZTY3ZiwjZWVlZjhhLCNmZGMwNjgsI2ZkYTY2OSwjZmM4YjY5LCNmOTZkNjksI2RjNjE3YV0pXG5cbiIsImYiOnsibG5nIjotMTAzLjU0NTc1MDgzODQyMDQyLCJsYXQiOjQ2Ljc1NDkwMjA0ODYzNjA0fSwiZyI6Mi42NTAwODUxMDA1MTMzMzEyLCJoIjoiVm95YWdlciJ9)
+
+Also, can try:
+`color: ramp(buckets($terr_type,"Territory","Unorganized Territory","District of Columbia","State"),[#E43872,#F8CA00,#3969AC,#9bbd4d,#994E95])`
+
 # Other
 
 + Stuart test with interactivity between points and lines
