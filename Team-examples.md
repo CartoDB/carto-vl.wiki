@@ -51,6 +51,14 @@ Rainfall totals from Hurricane Harvey aggregated to counties. The animation is b
 Also, can try:  
 `color: ramp(buckets($terr_type,"Territory","Unorganized Territory","District of Columbia","State"),[#E43872,#F8CA00,#3969AC,#9bbd4d,#994E95])`
 
+
+# Metadata Operators
+
+### US Population by County
+This map uses `viewportMAX` to draw symbol sizes proportional to population values in the current viewport and also applies the same to the color and outline width. When you zoom in, you will see the map update all of its symbology with the values in the current viewport
+
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoiY291bnR5X3BvaW50c193aXRoX3BvcHVsYXRpb25cbiIsImIiOiIiLCJjIjoibWFtYXRhYWtlbGxhIiwiZCI6Imh0dHBzOi8ve3VzZXJ9LmNhcnRvLmNvbSIsImUiOiJ3aWR0aDogICA3NSpzcXJ0KCRlc3RpbWF0ZV90b3RhbCkvc3FydCh2aWV3cG9ydE1heCgkZXN0aW1hdGVfdG90YWwpKVxuY29sb3I6IG9wYWNpdHkocmFtcChsaW5lYXIoJGVzdGltYXRlX3RvdGFsLHZpZXdwb3J0TUFYKCRlc3RpbWF0ZV90b3RhbCksdmlld3BvcnRNSU4oJGVzdGltYXRlX3RvdGFsKSkscHVycG9yKSwwLjcpXG5zdHJva2VXaWR0aDogMC4wNSpzcXJ0KCRlc3RpbWF0ZV90b3RhbC9zcXJ0KHZpZXdwb3J0TUFYKCRlc3RpbWF0ZV90b3RhbCkpKVxuc3Ryb2tlQ29sb3I6IG9wYWNpdHkocmFtcChsaW5lYXIoJGVzdGltYXRlX3RvdGFsLHZpZXdwb3J0TUFYKCRlc3RpbWF0ZV90b3RhbCksdmlld3BvcnRNSU4oJGVzdGltYXRlX3RvdGFsKSkscHVycG9yKSwwLjgpXG5cblxuXG5cbiIsImYiOnsibG5nIjotOTQuMjc2NjY4OTYzMjcxMzksImxhdCI6MzguMjE0MzQzMjk3NDQ5OTd9LCJnIjozLjEyNjk4MDEzODcyNDcyMiwiaCI6IkRhcmtNYXR0ZXIifQ==)
+
 # Other
 
 + Stuart test with interactivity between points and lines
