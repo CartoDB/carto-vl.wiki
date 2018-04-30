@@ -51,6 +51,8 @@ Rainfall totals from Hurricane Harvey aggregated to counties. The animation is b
 Also, can try:  
 `color: ramp(buckets($terr_type,"Territory","Unorganized Territory","District of Columbia","State"),[#E43872,#F8CA00,#3969AC,#9bbd4d,#994E95])`
 
+## Multi-scale animation with color interpolation
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidHhfMDEyNV9jb3B5X2NvcHkiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiBibGVuZCgzLFxuICAgICAgICAgICAgYmxlbmQoMywgMjAqbGluZWFyKCRhbW91bnQsMTAsMTAwKSwgbGluZWFyKHpvb20oKSwgMl4xMCwgXG4gICAgICAgICAgICAyXjE2KSksXG4gICAgICAgICAgICBsaW5lYXIoem9vbSgpLCAyXjgsIDJeMTApXG4pXG5jb2xvcjogcmFtcChsaW5lYXIoJGhvdXIsNSwyMCksW2RlZXBwaW5rLGdvbGQsdHVycXVvaXNlLGRhcmtzbGF0ZWJsdWVdKVxuZmlsdGVyOiB0b3JxdWUobGluZWFyKCR0eF9kYXRlX3Byb2MsdGltZSgnMjAxMi0wMy0wMVQwMDowMDowN1onKSx0aW1lKCcyMDEyLTAzLTAyVDIzOjU5OjU3WicpKSwyNCxmYWRlKDAsMC41KSkiLCJmIjp7ImxuZyI6Mi4xODM4NjY5NDUxOTgzNjA2LCJsYXQiOjQxLjM5OTcxOTE2NTg1MjEwNX0sImciOjEyLjMxNDA4NzU2ODU0NTc4NCwiaCI6IkRhcmtNYXR0ZXIifQ==)
 
 # Metadata Operators
 
