@@ -61,16 +61,22 @@ This map uses `viewportMAX` to draw symbol sizes proportional to population valu
 
 # `zoom()`
 
-## Linear interpolation of color based on zoom
+## Size symbols proportionate to zoom
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidHhfMDEyNV9jb3B5X2NvcHkiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiAwLjAwMDQqem9vbSgpXG5jb2xvcjogcmdiKDI1NSwwLDApIiwiZiI6eyJsbmciOjIuMTc0NDgyMDc2MDQ1MDI0LCJsYXQiOjQxLjQwMTY0MTIzMjg3NjV9LCJnIjoxNC4xODg5MTkyMjU2NzM4MiwiaCI6IkRhcmtNYXR0ZXIifQ==)
+
+## Linear interpolation of symbol size based on a zoom range
++ [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidHhfMDEyNV9jb3B5X2NvcHkiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiBibGVuZCgyLCAxNiwgbGluZWFyKHpvb20oKSwgMl4xMiwgMl4xNikpXG5jb2xvcjogcmdiYSgyNTUsMCwwLDEpIiwiZiI6eyJsbmciOjIuMTU2Mzk3MzMxMzI2ODQzNCwibGF0Ijo0MS4zNzYzMDk4NTkzMjA2NTZ9LCJnIjoxNS4xMTY1NzExODA4ODUzMzIsImgiOiJEYXJrTWF0dGVyIn0=) 
+
+## Linear interpolation of color based on zoom range
 + [MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidHhfMDEyNV9jb3B5X2NvcHkiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiAwLjAwNCp6b29tKClcbmNvbG9yOiByYW1wKGxpbmVhcih6b29tKCksIDJeMTAsIDJeMTQpLCBbcmVkLHllbGxvd10pXG5zdHJva2VDb2xvcjogIzAwMFxuc3Ryb2tlV2lkdGg6IDEiLCJmIjp7ImxuZyI6Mi4xNTYzMzkwMDAzMzQwMTQ2LCJsYXQiOjQxLjQyMjEzNjE5NTAzMjU4fSwiZyI6MTAuOTAwNDI3OTQxMTM5Mzk1LCJoIjoiRGFya01hdHRlciJ9)
 
 ### Hightlights
 This map demonstrates how you can change symbology through zoom.
 + at zooms <= 10 points are colored `red`
 + at zoom >=14 points are colored `yellow`
-+ between the zooms, the colores are interpolated
++ between the zooms, the colors are interpolated
 
-## Interpolate color and marker width
+## Interpolate color and marker width based on a zoom range
 +[MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidHhfMDEyNV9jb3B5X2NvcHkiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiBibGVuZCg1LDI1LGxpbmVhcih6b29tKCksIDJeMTAsIDJeMTYpKVxuY29sb3I6IHJhbXAobGluZWFyKHpvb20oKSwgMl4xMCwgMl4xNiksIFtyZWQseWVsbG93XSlcbnN0cm9rZUNvbG9yOiAjMDAwXG5zdHJva2VXaWR0aDogMSIsImYiOnsibG5nIjoyLjEyOTQ4OTU3OTY4Mzg3NzMsImxhdCI6NDEuNDY5MjMwNDM1NDYyMjF9LCJnIjoxMC40MDMyNDM0Njg3MDM5MSwiaCI6IkRhcmtNYXR0ZXIifQ==)
  
 
