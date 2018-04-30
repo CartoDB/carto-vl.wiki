@@ -69,6 +69,9 @@ This map demonstrates how you can change symbology through zoom.
 + at zooms <= 10 points are colored `red`
 + at zoom >=14 points are colored `yellow`
 + between the zooms, the colores are interpolated
+
+## Interpolate color and marker width
++[MAP](https://cartodb.github.io/carto-vl/examples/editor/index.html#eyJhIjoidHhfMDEyNV9jb3B5X2NvcHkiLCJiIjoiIiwiYyI6ImNhcnRvZ2wiLCJkIjoiaHR0cHM6Ly97dXNlcn0uY2FydG8uY29tIiwiZSI6IndpZHRoOiBibGVuZCg1LDI1LGxpbmVhcih6b29tKCksIDJeMTAsIDJeMTYpKVxuY29sb3I6IHJhbXAobGluZWFyKHpvb20oKSwgMl4xMCwgMl4xNiksIFtyZWQseWVsbG93XSlcbnN0cm9rZUNvbG9yOiAjMDAwXG5zdHJva2VXaWR0aDogMSIsImYiOnsibG5nIjoyLjEyOTQ4OTU3OTY4Mzg3NzMsImxhdCI6NDEuNDY5MjMwNDM1NDYyMjF9LCJnIjoxMC40MDMyNDM0Njg3MDM5MSwiaCI6IkRhcmtNYXR0ZXIifQ==)
  
 
 # Other
