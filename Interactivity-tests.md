@@ -1,6 +1,6 @@
 ![](https://image.ibb.co/nG9N5d/Selection_156.png)
 
-**Red Polygon**
+**Feature 1: red polygon**
 
 ```js
 {
@@ -28,7 +28,7 @@
 }
 ```
 
-**Green polygon**
+**Feature 2: green polygon**
 
 ```js
 {
