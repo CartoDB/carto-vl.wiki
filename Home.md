@@ -1,1 +1,1 @@
-Welcome to the renderer-prototype wiki!
+Welcome to the CARTO VL wiki!
